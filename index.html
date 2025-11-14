@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hexa Puzzle Game (Hamster Combat Style)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Hexa Puzzle Game (Hamster Combat Style)</h1>
+  <div id="score">Score: 0</div>
+  <div id="palette"></div>
+  <div class="game-container">
+    <svg id="hex-grid"></svg>
+  <div id="gameover-screen" style="display:none;">
+  <div class="gameover-dialog">
+    <div class="gameover-icon">🎮</div>
+    <div class="gameover-text">GAME OVER</div>
+    <div class="gameover-score">Final Score: <span id="finalScore"></span></div>
+    <button class="restart-btn" onclick="restartGame()">Play Again</button>  
+  </div>
+  
+  <script src="game.js"></script>
+</body>
+</html>
